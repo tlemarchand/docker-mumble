@@ -12,5 +12,5 @@ VOLUME ["/var/lib/mumble-server"]
 
 USER mumble-server
 
-ENTRYPOINT ["/usr/sbin/murmurd"]
+ENTRYPOINT ["/usr/bin/mumble-server"]
 CMD ["-fg", "-ini", "/etc/mumble-server.ini"]
